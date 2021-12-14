@@ -3,7 +3,7 @@
   + [Worklog](https://github.com/codestates/codecube/wiki/work-log)
   + [Team Rule](https://github.com/codestates/codecube/wiki/team-rules)
 + 기획
-  + [Requirements]()
+  + [Requirements](https://github.com/codestates/codecube/wiki/requirements)
   + [DB schema]()
   + [Prototype]()
   + [Wireframe]()
