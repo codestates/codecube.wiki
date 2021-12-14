@@ -1,4 +1,4 @@
-+ 홈
++ [홈](https://github.com/codestates/codecube/wiki)
 + 팀
   + [Worklog]()
   + [Team Rule]()
