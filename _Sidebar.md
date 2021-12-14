@@ -1,7 +1,7 @@
 + [홈](https://github.com/codestates/codecube/wiki)
 + 팀
   + [Worklog](https://github.com/codestates/codecube/wiki/work-log)
-  + [Team Rule]()
+  + [Team Rule](https://github.com/codestates/codecube/wiki/team-rules)
 + 기획
   + [Requirements]()
   + [DB schema]()
