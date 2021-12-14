@@ -5,7 +5,7 @@
 + 기획
   + [Requirements](https://github.com/codestates/codecube/wiki/requirements)
   + [DB schema](https://github.com/codestates/codecube/wiki/DB-Schema)
-  + [Wireframe]()
+  + [Wireframe](https://github.com/codestates/codecube/wiki/Wire-Frame)
   + [UI Design]()
   + [Final App View]()
   + [API]()
