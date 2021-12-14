@@ -9,4 +9,4 @@
   + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
   + [Final App View](https://github.com/codestates/codecube/wiki/App-View)
   + [API](https://github.com/codestates/codecube/wiki/API-Documents)
-+ [기술 레퍼런스]()
++ [기술 레퍼런스](https://github.com/codestates/codecube/wiki/References)
