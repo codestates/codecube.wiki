@@ -28,6 +28,12 @@
       깃헙 잔디 동기화
       > 외부 API 사용
 
+      요청에 따른 DB최신화 유지
+      > 회원가입 탈퇴 등에 따른 DB최신화
+
+      Mysql을 이용한 Data가공 및 전송
+      > 요청에따른 Data가공 후 전송
+
 + 데브옵스
 
       precommit 단계에서 semistandard 적용
