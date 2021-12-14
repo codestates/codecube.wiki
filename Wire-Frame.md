@@ -12,8 +12,8 @@
 ![](https://cdn.discordapp.com/attachments/919772630255534083/920295143649734707/unknown.png)
 
 ## 게시글 방문시(호스트)
-![](https://cdn.discordapp.com/attachments/919772630255534083/920281241180315658/2021-12-14_11.37.42.png)
+![](https://cdn.discordapp.com/attachments/919772630255534083/920295282032406568/unknown.png)
 
 ## 게시글 (작성 중)
-![](https://cdn.discordapp.com/attachments/919772630255534083/920281241473933342/2021-12-14_11.37.50.png)
+![](https://cdn.discordapp.com/attachments/919772630255534083/920295230333411358/unknown.png)
 
