@@ -7,7 +7,7 @@
   + [DB schema](https://github.com/codestates/codecube/wiki/DB-Schema)
   + [Wireframe](https://github.com/codestates/codecube/wiki/Wire-Frame)
   + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
-  + [Final App View]()
+  + [Final App View](https://github.com/codestates/codecube/wiki/App-View)
   + [API]()
   + [FlowChart]()
 + [기술 레퍼런스]()
