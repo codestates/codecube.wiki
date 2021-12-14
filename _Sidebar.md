@@ -6,7 +6,7 @@
   + [Requirements](https://github.com/codestates/codecube/wiki/requirements)
   + [DB schema](https://github.com/codestates/codecube/wiki/DB-Schema)
   + [Wireframe](https://github.com/codestates/codecube/wiki/Wire-Frame)
-  + [UI Design]()
+  + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
   + [Final App View]()
   + [API]()
   + [FlowChart]()
