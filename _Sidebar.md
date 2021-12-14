@@ -13,4 +13,5 @@
   + [API](https://github.com/codestates/codecube/wiki/API-Documents)
 
 :wrench:[기술 레퍼런스](https://github.com/codestates/codecube/wiki/References)
-:computer:[Architecture]()
+
+:computer:[Architecture](https://github.com/codestates/codecube/wiki/Architecture)
