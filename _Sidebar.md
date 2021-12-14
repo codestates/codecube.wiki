@@ -4,8 +4,7 @@
   + [Team Rule](https://github.com/codestates/codecube/wiki/team-rules)
 + 기획
   + [Requirements](https://github.com/codestates/codecube/wiki/requirements)
-  + [DB schema]()
-  + [Prototype]()
+  + [DB schema](https://github.com/codestates/codecube/wiki/DB-Schema)
   + [Wireframe]()
   + [UI Design]()
   + [Final App View]()
