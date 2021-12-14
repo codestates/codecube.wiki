@@ -9,6 +9,5 @@
   + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
   + [Final App View](https://github.com/codestates/codecube/wiki/App-View)
   + [API](https://github.com/codestates/codecube/wiki/API-Documents)
-  + [FlowChart]()
 + [기술 레퍼런스]()
 + [SideBar Guide Reference]()
