@@ -6,7 +6,7 @@
 ![](https://cdn.discordapp.com/attachments/919772630255534083/920281240500858901/2021-12-14_11.36.49.png)
 
 ## 메인 페이지(로그인 하지 않은 상태)
-![](https://cdn.discordapp.com/attachments/919772630255534083/920281240710565888/2021-12-14_11.36.55.png)
+![](https://cdn.discordapp.com/attachments/919772630255534083/920288041711587368/unknown.png)
 
 ## 게시글 방문시
 ![](https://cdn.discordapp.com/attachments/919772630255534083/920281240953827338/2021-12-14_11.37.18.png)
