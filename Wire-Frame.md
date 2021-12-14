@@ -1,6 +1,3 @@
-# 수정중
-
----
 
 ## 메인 페이지(로그인 시)
 ![](https://cdn.discordapp.com/attachments/919772630255534083/920295070589149184/unknown.png)
