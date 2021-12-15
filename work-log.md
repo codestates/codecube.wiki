@@ -46,7 +46,7 @@
 
 + Stack: 
 
-+ Contributions: 프로젝트 소개 제작
++ Contributions: 새로운 프로젝트 회의 플렛폼 추천(Gather Town), 프로젝트 소개 제작
 
 </div>
 </details>
