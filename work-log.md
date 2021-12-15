@@ -34,7 +34,7 @@
 
 + Stack: 
 
-+ Contributions: 팀 로고 제작, DB 스키마 작성
++ Contributions: 팀 로고 제작, DB 스키마 작성, 아키텍처 모식도 제작
 
 </div>
 </details>
