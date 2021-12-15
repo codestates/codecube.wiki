@@ -10,7 +10,7 @@
 
 + Stack: 
 
-+ Contributions: 
++ Contributions: Team Leader
 
 </div>
 </details>
@@ -22,7 +22,7 @@
 
 + Stack: 
 
-+ Contributions: 
++ Contributions: 프로젝트 목업, 와이프레임 제작
 
 </div>
 </details>
@@ -34,7 +34,7 @@
 
 + Stack: 
 
-+ Contributions: 
++ Contributions: 팀 로고 제작, DB 스키마 작성
 
 </div>
 </details>
@@ -46,7 +46,7 @@
 
 + Stack: 
 
-+ Contributions: 
++ Contributions: 프로젝트 소개 제작
 
 </div>
 </details>
