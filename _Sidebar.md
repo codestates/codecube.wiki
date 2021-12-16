@@ -1,4 +1,4 @@
-[피드백])
+[피드백](https://github.com/codestates/codecube/wiki/%ED%94%BC%EB%93%9C%EB%B0%B1)
 
 :house:[홈](https://github.com/codestates/codecube/wiki)
 
