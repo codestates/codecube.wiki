@@ -12,7 +12,7 @@
   + [Wireframe](https://github.com/codestates/codecube/wiki/Wire-Frame)
   + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
   + [Final App View](https://github.com/codestates/codecube/wiki/App-View)
-  + [API](https://github.com/codestates/codecube/wiki/API-Documents)
+  + [API](https://undefined-88.gitbook.io/code-cube-api-document/reference/code-cube-api-reference)
 
 :wrench:[기술 레퍼런스](https://github.com/codestates/codecube/wiki/References)
 
