@@ -10,7 +10,7 @@
   + [Requirements](https://github.com/codestates/codecube/wiki/requirements)
   + [DB schema](https://github.com/codestates/codecube/wiki/DB-Schema)
   + [Prototype](https://www.figma.com/file/zDnPt4Ge57EmGkaw9KBfLH/codecube-prototype?node-id=0%3A1)
-  + [Wireframe](https://github.com/codestates/codecube/wiki/Wire-Frame)
+  + [Wireframe](https://www.figma.com/file/Yt6yBsaOFgKWFPGw7t3FmH/codecube-Wireframe?node-id=0%3A1)
   + [UI Design](https://github.com/codestates/codecube/wiki/UI-Design)
   + [Final App View](https://github.com/codestates/codecube/wiki/App-View)
   + [API](https://undefined-88.gitbook.io/code-cube-api-document/reference/code-cube-api-reference)
