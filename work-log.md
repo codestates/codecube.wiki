@@ -72,7 +72,8 @@
  ![ec2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=AmazonEC2&logoColor=black) ![s3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=AmazonS3&logoColor=black) ![rds](https://img.shields.io/badge/RDS-0078D2?style=flat-square&logo=AmazonRDS&logoColor=black)
 
 + Contributions: 새로운 프로젝트 회의 플렛폼 추천(Gather Town), 프로젝트 소개 제작
-* api 기획 및 통신 구현
+* JWT 유저 정보 토큰 구현
+* 유저, 게시판 기능 api 기획 및 통신 구현
 * Oauth 2.0 소셜로그인 및 외부 api 정보요청 구현
 * Sequelize, mysql 데이터베이스 CRUD
 * 서비스 발표 슬라이드 및 영상 제작
