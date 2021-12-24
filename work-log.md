@@ -44,7 +44,21 @@
 + Stack: ![node-js](https://img.shields.io/badge/Node%20Js-339933?style=flat-square&logo=Node.Js&logoColor=black) ![nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=flat-square&logo=Nodemon&logoColor=black) ![mysql](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=black) ![jwt](https://img.shields.io/badge/JWT-FFB3C7?style=flat-square&logo=JSONWebTokens&logoColor=black) ![express](https://img.shields.io/badge/Express-EEEEEE?style=flat-square&logo=Express&logoColor=black) ![sequelize](https://img.shields.io/badge/sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=black) ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900)
  ![ec2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=AmazonEC2&logoColor=black) ![s3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=AmazonS3&logoColor=black) ![rds](https://img.shields.io/badge/RDS-0078D2?style=flat-square&logo=AmazonRDS&logoColor=black)
 
-+ Contributions: 팀 로고 제작, DB 스키마 작성, 아키텍처 모식도 제작
++ Contributions: <br>
+ 1. Basic <br>
+    1.1 아이디어 기획 <br>
+    1.2 팀 로고 제작 <br>
+ 2. 프론트앤드 <br> 
+ 3. 백앤드 <br>
+    3.1 Sequelize DB 테이블구성, seed를 이용한 DummyData 구성 <br>
+    3.2 DB Schema구성, 구현 <br>
+    3.3 쿠키를 이용한 클라이언트 로그인 상태구현 <br>
+    3.4 유저 회원가입 기능 구현 <br>
+    3.5 유저 회원정보 수정 기능 구현 <br>
+    3.6 유저 회원 탈퇴 기능 구현 <br>
+    3.7 로그인상태에서 회원정보 불러오기 기능구현 <br>
+    3.8 유저 로그아웃 상태 구현 <br> 
+    3.9 프로젝트 참가확정,대기 중인 멤버 선택 기능 구현 <br>
 
 </div>
 </details>
