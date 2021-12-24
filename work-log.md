@@ -14,7 +14,7 @@
 ![rds](https://img.shields.io/badge/RDS-0078D2?style=flat-square&logo=AmazonRDS&logoColor=black)
 
 
-+ Contributions: Team Leader
++ Contributions: Team Leader, 웹디자인, 프로젝트 불러오기, 프로젝트에 참여하고 있는 인원 불러오기, 프로젝트 참여 신청자 불러오기, 프로젝트 참여 수락 거절 구현, 개인 게시판 입장시 내가 프로젝트를 만든 사람인지 특정 프로젝트에 참여중인 사람인지, 참여 신청을 올려서 기다리고 있는지에 따른 다른 UI 구현
 
 </div>
 </details>
@@ -31,7 +31,7 @@
 
 
 
-+ Contributions: 프로젝트 목업, 와이프레임 제작
++ Contributions: 프로젝트 목업, 와이프레임 제작, 반응형 CSS제작, 로그인 로그아웃 , 개인정보수정, 회원 탈퇴, 소셜 로그인 구현., 깃헙 잔디호출 구현, 직업구직란 구현
 
 </div>
 </details>
